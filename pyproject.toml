@@ -1,0 +1,19 @@
+[project]
+name = "jin10-daily-brief"
+version = "1.0.0"
+description = "金十每日要闻简报：采集公开快讯接口并按交易日推送到企业微信"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = ["requests>=2.32,<3"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
